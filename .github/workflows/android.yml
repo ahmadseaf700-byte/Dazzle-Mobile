@@ -1,6 +1,7 @@
 name: Android CI
 
 on:
+  # Keep PR builds running when commits are pushed to an open pull request.
   pull_request:
     branches-ignore:
       - 'l10n_v3_openjdk' 
