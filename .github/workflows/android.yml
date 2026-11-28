@@ -104,11 +104,11 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Dazzle-Mobile-debug (recommended)
-          path: out/app-debug.*
+          path: out/Dazzle-Mobile-debug.*
 
       - name: Upload release APK
         if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: Dazzle-Mobile-release
-          path: out/app-release.*
+          path: out/Dazzle-Mobile-release.*
